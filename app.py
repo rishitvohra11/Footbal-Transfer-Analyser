@@ -4,9 +4,11 @@ import joblib
 
 st.set_page_config(page_title="Football Transfer Analyser", page_icon="⚽", layout="wide")
 
-model = joblib.load('models/transfer_model.pkl')
-le_position = joblib.load('models/label_encoder.pkl')
-le_foot = joblib.load('models/label_encoder_foot.pkl')
+model = joblib.load('transfer_model.pkl')
+le_position = joblib.load('label_encoder.pkl')
+le_foot = joblib.load('label_encoder_foot.pkl')
+
+
 
 transfers = pd.read_csv('data/transfers.csv')
 players = pd.read_csv('data/players.csv')
