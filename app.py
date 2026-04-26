@@ -10,8 +10,8 @@ le_foot = joblib.load('label_encoder_foot.pkl')
 
 
 
-transfers = pd.read_csv('data/transfers.csv')
-players = pd.read_csv('data/players.csv')
+transfers = pd.read_csv('https://raw.githubusercontent.com/davidcariboo/player-scores/main/data/transfers.csv')
+players = pd.read_csv('https://raw.githubusercontent.com/davidcariboo/player-scores/main/data/players.csv')
 
 # header
 st.title("⚽ Football Transfer Market Analyser")
